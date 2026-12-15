@@ -12,7 +12,7 @@ Developer at Grupo Autoglass, shipping REST APIs, asynchronous Kafka integration
 - **Testing:** raised domain-layer mutation score from 67% to over 98% (Stryker.NET), now a pipeline gate.
 - **AI engineering:** built a Spec-Driven Development framework (4 plugins, 2 agents, 13 skills, ~70 engineers) and co-architected a multi-agent orchestrator that goes from ticket to pull request.
 - **Legacy:** removed ~110 controllers and ~16 obsolete jobs with zero production incidents.
-- **Migrations:** .NET 8 → 10 and Angular 19 → 21 (solo), with no visual regressions.
+- **Migrations:** .NET 8 → 10 and Angular 19 → 21 (solo) and 21 → 22, with no visual regressions.
 
 ## Projects
 
