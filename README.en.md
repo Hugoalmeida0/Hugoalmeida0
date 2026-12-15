@@ -2,7 +2,7 @@
 
 **Full Stack Developer · C#/.NET and Angular · AI-assisted development**
 
-[LinkedIn](https://www.linkedin.com/in/hugo-lopes-almeida/) · [Email](mailto:hugo.lopesalmeida2005@gmail.com) · [Versão em português](README.md)
+[LinkedIn](https://www.linkedin.com/in/hugo-lopes-almeida/) · [Email](mailto:hugo.lopesalmeida2005@gmail.com) · [Discord](https://discord.com/users/472069191571341323) (hugol7467) · [Versão em português](README.md)
 
 Developer at Grupo Autoglass, shipping REST APIs, asynchronous Kafka integrations, performance work, testing and framework migrations to production. I'm part of the 8-person AI squad building the AI-assisted development environment for a business unit. Before software, I spent three years in commercial account management.
 

@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack · C#/.NET e Angular · Desenvolvimento assistido por IA**
 
-[LinkedIn](https://www.linkedin.com/in/hugo-lopes-almeida/) · [E-mail](mailto:hugo.lopesalmeida2005@gmail.com) · [English version](README.en.md)
+[LinkedIn](https://www.linkedin.com/in/hugo-lopes-almeida/) · [E-mail](mailto:hugo.lopesalmeida2005@gmail.com) · [Discord](https://discord.com/users/472069191571341323) (hugol7467) · [English version](README.en.md)
 
 Desenvolvedor no Grupo Autoglass, com entregas em produção em APIs REST, integrações assíncronas com Kafka, performance, testes e migração de framework. Faço parte da squad de IA (8 pessoas) que constrói o ambiente de desenvolvimento assistido por IA de uma unidade de negócio. Antes de programar, atuei três anos em gestão de relacionamento comercial.
 
