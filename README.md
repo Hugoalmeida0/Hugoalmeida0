@@ -12,7 +12,7 @@ Desenvolvedor no Grupo Autoglass, com entregas em produção em APIs REST, integ
 - **Testes:** mutation score da camada de domínio de 67% para mais de 98% (Stryker.NET), hoje um gate da pipeline.
 - **IA na engenharia:** criei um framework de Spec-Driven Development (4 plugins, 2 agentes, 13 skills, ~70 engenheiros) e co-arquitetei um orquestrador multiagente que vai do card ao Pull Request.
 - **Legado:** removi ~110 controllers e ~16 jobs obsoletos, sem incidentes em produção.
-- **Migrações:** .NET 8 → 10 e Angular 19 → 21 (solo), sem regressão visual.
+- **Migrações:** .NET 8 → 10 e Angular 19 → 21 (solo) e 21 → 22, sem regressão visual.
 
 ## Projetos
 
